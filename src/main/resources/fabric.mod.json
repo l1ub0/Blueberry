@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "blueberriesvanilla",
+	"version": "${version}",
+	"name": "BlueberriesVanilla",
+	"description": "This is my first Minecrat Mod! It is about Blueberries",
+	"authors": [
+		"Ashtoret"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/blueberriesvanilla/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.ash.mod.BlueberriesVanilla"
+		],
+		"fabric-datagen": [
+			"net.ash.mod.BlueberriesVanillaDataGenerator"
+		],
+		"client": [
+			"net.ash.mod.Client"
+		]
+	},
+	"mixins": [
+		"blueberriesvanilla.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.6",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
